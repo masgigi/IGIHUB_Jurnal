@@ -1,0 +1,6 @@
+{
+  "name": "Jurnal Digital Kelas VI",
+  "description": "Aplikasi Jurnal Digital Pembelajaran Harian Kelas VI SD terintegrasi ATP/CP Kurikulum Merdeka Fase C, Rekap Kehadiran Siswa, Laporan PDF/Print, dan AI Asisten Guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
